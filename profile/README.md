@@ -1,28 +1,12 @@
-<p align="center">
-  <img src="./kekvpn.png" width="96" height="96" alt="KekVPN frog">
-</p>
+<table align="center">
+  <tr>
+    <td align="center"><a href="https://apps.apple.com/app/id6758721368"><img src="https://raw.githubusercontent.com/KekVPN/.github/main/profile/app-store.svg" width="114" alt="App Store"></a></td>
+    <td align="center"><a href="https://play.google.com/store/apps/details?id=com.kekvpn.app"><img src="https://raw.githubusercontent.com/KekVPN/.github/main/profile/google-play.png" width="146" alt="Google Play"></a></td>
+  </tr>
+  <tr>
+    <td align="center">iPhone · iPad<br>Apple TV</td>
+    <td align="center">Android<br>Android TV</td>
+  </tr>
+</table>
 
-<h1 align="center">KekVPN</h1>
-
-<p align="center">Start free on your phone, tablet or TV. With Premium, you can pick a country and use up to five devices.</p>
-
-<p align="center">
-  <a href="https://kekvpn.com/">Website</a> ·
-  <a href="https://t.me/kekvpnapp">Telegram</a> ·
-  <a href="https://t.me/KekSupportBot">Get help</a>
-</p>
-
-## 📲 Get KekVPN
-
-| Your device | Where to install |
-| :--- | :--- |
-| iPhone · iPad | [App Store](https://apps.apple.com/app/id6758721368) |
-| Android phone · tablet | [Google Play](https://play.google.com/store/apps/details?id=com.kekvpn.app) |
-| Apple TV | [App Store](https://apps.apple.com/app/id6758721368) |
-| Android TV | [Google Play](https://play.google.com/store/apps/details?id=com.kekvpn.app) |
-
-**On the big screen?** Open the store on your TV and search for **KekVPN** with your remote.
-
-## 💬 Need a hand?
-
-[Chat with support on Telegram](https://t.me/KekSupportBot) or email [support@kekvpn.com](mailto:support@kekvpn.com). Tell us which device you’re using and what happened.
+<p align="center"><a href="https://t.me/kekvpnapp">Telegram</a> · <a href="https://t.me/KekSupportBot">Support</a> · <a href="mailto:support@kekvpn.com">Email</a></p>
